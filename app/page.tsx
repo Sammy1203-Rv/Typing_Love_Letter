@@ -204,7 +204,7 @@ function Home() {
       {
         phase === "done" && (
           <div className="text-white text-xl leading-8 whitespace-pre-wrap overflow-y-auto max-h-[80vh] w-full px-4  border-gray-600 rounded-md text-center">
-            Best wishes to you
+            You'll Always Have a Favourite Place In MY HEART ❤️
           </div>
         )
       }
